@@ -1,0 +1,4 @@
+streamlit
+tensorflow-cpu
+huggingface_hub
+numpy
