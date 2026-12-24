@@ -10,6 +10,8 @@ Sherlock Holmes text (not included).
 
 Final training accuracy 0.397.
 
+Note: the model learns from a limited Sherlock Holmes text, and a sentence often has many valid next words, so accuracy stays low.
+
 ## Run
 
 ```
